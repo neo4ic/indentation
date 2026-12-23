@@ -1,0 +1,65 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Impressions Live • Indentation</title>
+<style>
+@font-face{font-family:Space;src:url(400.ttf)}@font-face{font-family:Space;src:url(700.ttf);font-weight:700}
+*{box-sizing:border-box}body{margin:0;background:#090910;color:#faf9ff;font:16px Space,Arial,sans-serif;--violet:#b99aff;--line:#ffffff1c}
+button,input,select,a{color:inherit;background:none;font:inherit;border:none;text-decoration:none;cursor:pointer;padding:0}
+button:hover,a:hover{color:var(--violet)}button,a,label,.flex,header,nav,article{display:flex;align-items:center;gap:10px}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{width:min(87%,1240px);margin:auto}header{height:80px;justify-content:space-between}nav{gap:34px;font-size:15px;font-weight:700}
+.brand{width:224px;height:auto;stroke-width:4.4;stroke-linecap:butt;stroke-linejoin:miter}
+.box{padding:11px 18px;border:1px solid #ffffff45;border-radius:30px}.box:hover{border-color:var(--violet)}
+section{border-block:1px solid var(--line);position:relative;background:#080812;isolation:isolate}
+canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero{padding:clamp(54px,5vw,85px) 0}
+small{display:flex;gap:12px;align-items:center;font:700 12px monospace;letter-spacing:2px;color:#cfbaff}
+small:before{content:'';width:8px;height:8px;background:#b589ff;box-shadow:0 0 12px #ac69ff;border-radius:50%}
+h1{font-size:min(7.45vw,107px);letter-spacing:-.053em;line-height:.91;margin:25px 0 17px}
+.live{display:flex;align-items:center;color:var(--violet);gap:.23em}
+.live i{display:flex;gap:.047em;align-items:center}.live b{width:.052em;background:currentColor;border-radius:5px}
+p{margin:0 0 32px;color:#c8c5d8;font-size:clamp(17px,1.45vw,22px)}strong{color:white}
+.cta{gap:15px}.cta>*{height:51px;padding:0 24px;font-weight:bold;border-radius:40px}
+.primary{background:#bfa3ff;color:#100922}.primary:hover,.round:hover{background:#dbc9ff;color:#100922}
+main{padding:42px 0 135px}.tools{justify-content:space-between;margin-bottom:26px}
+h2{font-size:clamp(26px,2.35vw,36px);margin:0;letter-spacing:-1.3px}
+#count{color:#c5afff;font:14px monospace;background:#221b35;padding:4px 9px;border-radius:6px}
+label,select{border:1px solid #33313e;border-radius:9px;height:44px;padding:0 15px;font-size:14px;background:#11111b}label{color:#aaa7bb}
+input[type=search]{width:190px;cursor:text;color:white;outline:none}label:focus-within{border-color:#be9afa}input::placeholder{color:#aba8bc}
+article{border-top:1px solid var(--line);padding:17px 0;gap:22px}
+.round{width:43px;height:43px;justify-content:center;border:1px solid #ffffff52;border-radius:50%;flex:none}
+.cover{width:62px;height:62px;border-radius:7px;flex:none}
+.name{font-size:19px;letter-spacing:-.5px;font-weight:700;text-align:left;display:block;min-width:230px}
+sub{display:block;font:14px Space;color:#aaa7bc;letter-spacing:0;margin-top:4px}
+.wave{display:flex;align-items:center;gap:2px;height:42px;flex:1;margin:0 4%;overflow:hidden}
+.wave i{background:#615c78;flex:1;border-radius:5px}.active .wave i,.active .round{background:#b795ff;color:black}
+.heart,.link{color:#bcb8ce;padding:8px}.liked svg{fill:#c49cff;color:#c49cff}
+#more{margin:25px auto}footer{margin-top:52px;justify-content:space-between;color:#aaa7bc;font-size:14px}
+aside{position:fixed;bottom:0;background:#171524fa;border-top:1px solid #403554;width:100%;padding:18px 0;box-shadow:0 -10px 40px #0005}
+[hidden]{display:none!important}#seek{flex:1;min-width:50px;accent-color:var(--violet)}time{font:12px monospace}#status{font-size:13px;color:#cdb9ff}#info{min-width:185px}#note{position:fixed;bottom:140px;left:50%;transform:translateX(-50%);background:#392858;padding:10px;border-radius:8px}
+@media(max-width:960px){.tools{align-items:flex-start;flex-direction:column;gap:18px}nav{gap:18px}.brand{width:182px}article{gap:12px}.wave{margin:0 1%}.wrap{width:90%}}
+@media(max-width:739px){header{height:65px}.brand{width:40vw;max-width:185px}nav{font-size:13px;gap:14px}nav .box{padding:0;border:0;gap:3px}nav svg{width:16px}nav a:first-child,.wave,.desktop{display:none}.hero{padding:272px 0 34px}small{font-size:10px;letter-spacing:1.4px}h1{font-size:13.5vw;margin:16px 0}p{font-size:15px;margin-bottom:22px}.cta{gap:9px}.cta>*{height:46px;padding:0 15px;font-size:14px;gap:7px}main{padding-top:28px}.filters{width:100%}label{flex:1;min-width:0;padding:0 10px}input[type=search]{min-width:0;width:100%}article{gap:9px}.cover{width:44px;height:44px}.name{flex:1;min-width:0;font-size:16px}sub{font-size:12px}.round{width:36px;height:36px}.heart,.link{padding:4px}.controls{flex-wrap:wrap;gap:8px}#info{flex:1;min-width:125px;font-size:14px}.timing{order:5;width:100%;flex:auto!important}footer{align-items:start;flex-direction:column}}
+</style><link rel=stylesheet href="listen.css">
+<body><header class=wrap><a href="#" aria-label="Indentation home"><svg class=brand viewBox="0 0 306 34"><path d="M3 2V32M14 32V6L41 27V2M49 4H63A13 13 0 0 1 63 30H49M82 4H106M88 17H106M82 30H106M114 32V6L141 27V2M148 4H174M154 4V32M170 32L184 5L198 32M194 4H220M200 4V32M227 2V32M250 3A14 14 0 1 0 250.01 3M273 32V6L302 27V2"/></svg></a>
+<nav><a href="#archive" id=all>Episodes</a><a href="#archive" id=saved>Saved</a><button class=contact>Contact<span class=desktop> Indentation</span></button><a class=box href="https://impressionssandiego.com/san-diego-wedding-dj" target=_blank rel=noopener>Wedding DJ <span data-i=out></span></a></nav></header>
+<section><canvas></canvas><div class="hero wrap"><small>THURSDAYS ON BASSDRIVE</small>
+<h1>IMPRESSIONS<span class=live>LIVE<i id=eq></i></span></h1>
+<p>Drum & bass with <strong>Indentation</strong> from San Diego, CA</p>
+<div class="flex cta"><button class=primary id=latest></button><a class=box href="https://www.bassdrive.com/" target=_blank rel=noopener><span data-i=radio></span>Bassdrive <span data-i=out></span></a><button id=randomize><span data-i=shuffle></span>Shuffle</button></div></div></section>
+<main class=wrap id=archive>
+<div id=jump hidden class="strip flex"><div><small>SHARED MOMENT</small><b id=jumpText></b></div><button class="box primary" id=jumpPlay>Play from here</button><button aria-label="Dismiss shared moment" id=dismiss data-i=close></button></div>
+<div id=resume hidden class="strip flex"><div><small>CONTINUE LISTENING</small><b id=last></b></div><button class=box id=resumePlay>Resume</button></div>
+<div id=stash hidden><h2>Saved moments</h2><div id=marks></div></div><div class="flex tools"><div class=flex><h2 id=heading>Episode archive</h2><span id=count></span></div>
+<div class="flex filters"><label><span data-i=search></span><input id=q type=search placeholder="Search episodes" aria-label="Search episodes"></label><select aria-label="Filter by year" id=year><option value="">All years</option></select></div></div>
+<div id=list></div><button class=box id=more>Load more episodes</button>
+<div class="connect"><div><small>BEYOND THE SHOW</small><h2>Connect with Indentation</h2></div><button class="contact primary box">Contact Indentation <span data-i=out></span></button><div class=social></div></div>
+<footer class=flex><a href="https://archives.bassdrivearchive.com/4%20-%20Thursday/Impressions%20-%20Indentation/" target=_blank>Browse Bassdrive archives ↗</a><a href="https://impressionssandiego.com/" target=_blank>Weddings & events • Impressions San Diego ↗</a></footer></main>
+<dialog id=contactSheet><form method=dialog><button aria-label="Close contact" data-i=close></button></form>
+<small>SAN DIEGO, CA</small><h2>Contact Indentation</h2>
+<p>Reach Nicholas Witzler through Impressions San Diego for radio inquiries, guest mixes or bookings.</p>
+<a class="box primary" href="mailto:info@impressionssandiego.com?subject=Impressions%20Live%20%7C%20Indentation">Email Indentation <span data-i=out></span></a>
+<button id=email>info@impressionssandiego.com <span data-i=copy></span></button>
+<a href="https://impressionssandiego.com/contact" target=_blank rel=noopener>Event inquiry form ↗</a>
+<div class=social></div>
+<a id=extra target=_blank rel=noopener href="https://soundcloud.com/indentation/20230427-210330-impressions-live-w-your-host-indentation-episode-615-come-ay-hi-on-facebook">Listen to episode 615 on SoundCloud ↗</a></dialog>
+<dialog id=marker><form method=dialog><button aria-label="Cancel" data-i=close></button></form><small id=stamp></small><h2>Save this moment</h2><form id=markForm><input id=labelText placeholder="Name this moment (optional)" aria-label="Moment name" maxlength=70><button class="box primary">Save moment</button></form><p>Find it in Saved on this device.</p></dialog>
+<aside hidden id=player><div class="wrap flex controls"><div id=info><b id=titleText></b><div id=status></div></div><button id=prev aria-label="Previous recording" data-i=prev></button><button class="round primary" id=toggle></button><button id=next aria-label="Next recording" data-i=next></button><div class="flex timing" style="flex:1"><time id=elapsed></time><input type=range min=0 max=1000 value=0 id=seek aria-label="Seek"><time id=duration></time></div><div class="flex marktools"><button id=bookmark aria-label="Save moment" title="Save moment"><span data-i=mark></span><span>Save moment</span></button><button id=shareTime aria-label="Share this time" title="Share this time"><span data-i=link></span><span>Share time</span></button></div><a id=source target=_blank aria-label="Open audio file" data-i=out></a><button id=closePlayer aria-label="Close player" data-i=close></button></div></aside><div id=note hidden role=status></div>
+<script src=art.js></script><script src=data.js></script><script src=app.js></script><script src=listen.js></script></body></html>
